@@ -89,7 +89,7 @@ def view_summary():
     # Print category totals with 2 decimal places
     for category, value in category_dict.items():
         print(f"{category}:{value:.2f}")
-
+#load
 
 # Call summary function (Day 1 test)
 view_summary()
